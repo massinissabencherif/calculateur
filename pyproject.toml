@@ -1,0 +1,28 @@
+[project]
+name = "calculateur"
+version = "0.1.0"
+description = "Calculateur de la Forge : statistiques appariées"
+readme = "README.md"
+authors = [
+    { name = "Massinissa Bencherif", email = "167068294+massinissabencherif@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "scipy>=1.18.1",
+]
+
+[project.scripts]
+calculateur = "calculateur.__main__:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
